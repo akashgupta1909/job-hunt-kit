@@ -16,7 +16,7 @@ Everything is grounded in **your own work inventory**, a detailed file of what y
 ## Install
 
 ```
-/plugin marketplace add <github-user>/job-hunt-kit
+/plugin marketplace add akashgupta1909/job-hunt-kit
 /plugin install job-hunt-kit@job-hunt-kit
 ```
 
