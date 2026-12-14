@@ -1,0 +1,9 @@
+{
+  "name": "job-hunt-kit",
+  "version": "0.1.0",
+  "description": "Find jobs across public ATS boards and VC job boards, tailor LaTeX resumes, and write honest application answers, referral notes and video scripts, all grounded in your own work inventory.",
+  "author": {
+    "name": "Akash Gupta"
+  },
+  "keywords": ["jobs", "job-search", "resume", "career", "applications"]
+}

@@ -1,0 +1,153 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{\scshape\raggedright\large\bfseries}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{3pt}
+
+\pdfgentounicode=1
+
+% Commands
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+  \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textbf{\small #2} \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% Plus sign for counts like 12+ and 2M+ (change here to restyle all of them)
+\newcommand{\plus}{\raisebox{0.15ex}{\fontfamily{cmss}\selectfont +}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}, topsep=0pt, partopsep=0pt, itemsep=7pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{
+\begin{itemize}[leftmargin=0.18in,label=\textbullet, topsep=3pt, partopsep=0pt, itemsep=4pt, parsep=0pt]
+}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+\begin{document}
+\begin{document}
+
+% Header. Fill from profile/contact.md. Drop any link the user doesn't have.
+\begin{center}
+    {\Huge \scshape <FULL NAME>} \\ \vspace{2pt}
+    \vspace{4pt}
+    \small
+    \makebox[\textwidth][c]{%
+    \raisebox{-0.1\height}\faPhone\ <PHONE>\hspace{7pt}%
+    \textcolor{OliveGreen}{\href{mailto:<EMAIL>}{\faEnvelope\ \underline{<EMAIL>}}}\hspace{7pt}%
+    \textcolor{OliveGreen}{\href{<LINKEDIN URL>}{\faLinkedin\ \underline{<LINKEDIN SHORT>}}}\hspace{7pt}%
+    \textcolor{OliveGreen}{\href{<PORTFOLIO URL>}{\faGlobe\ \underline{Portfolio}}}\hspace{7pt}%
+    \textcolor{OliveGreen}{\href{<GITHUB URL>}{\faGithub\ \underline{GitHub}}}%
+    }
+    \vspace{-8pt}
+\end{center}
+
+% Experience. Most recent first. 3-8 bullets for the current role, 2-4 for older ones.
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{<Title> $|$ \textcolor{OliveGreen}{\href{<COMPANY URL>}{<Company>}}}{<Start> -- <End or Present>}
+{<Full Time or Internship> $|$ <Scale, e.g. 1M\plus{} Users>}{<City, Country> | <Remote or Hybrid>}
+
+\resumeItemListStart
+
+\resumeItem{<Action verb> <what you built> with <tech>, <result with a \textbf{number}>.}
+
+\resumeItem{<Action verb> <what you built> with <tech>, <result with a \textbf{number}>.}
+
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% Projects. Include for AI, early-career, or career-switch resumes. Link the repo.
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\textcolor{OliveGreen}{\href{<REPO URL>}{<Project>}}}{<Year>}
+{<One-line description>}{<Main tech>}
+
+\resumeItemListStart
+\resumeItem{<What it does and the measured result, e.g. eval score or test count>.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% Education
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{<College>}{<Graduation month and year>}
+{<Degree>}{<Grade, only if strong>}
+
+\resumeSubHeadingListEnd
+
+% Technical skills. Reorder the rows so the target role's family comes first.
+\section{Technical Skills}
+
+\begin{itemize}[leftmargin=0.01in, label={}, topsep=0pt, partopsep=0pt]
+\small{\item{
+
+\textbf{Languages:} <...> \\
+
+\textbf{Frontend:} <...> \\
+
+\textbf{Backend:} <...> \\
+
+\textbf{Databases \& Cloud:} <...> \\
+
+\textbf{Tools:} <...>
+
+}}
+\end{itemize}
+
+% Achievements. Optional.
+\section{Achievements}
+
+\resumeItemListStart
+\resumeItem{<Hackathon, ranking, publication>.}
+\resumeItemListEnd
+
+\end{document}

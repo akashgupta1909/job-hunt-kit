@@ -1,0 +1,13 @@
+{
+  "name": "job-hunt-kit",
+  "owner": {
+    "name": "Akash Gupta"
+  },
+  "plugins": [
+    {
+      "name": "job-hunt-kit",
+      "source": "./",
+      "description": "Job hunting, resume tailoring and application writing skills for Claude Code."
+    }
+  ]
+}
